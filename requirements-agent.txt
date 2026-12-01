@@ -1,0 +1,2 @@
+-r requirements.txt
+browser-use==1.0.6

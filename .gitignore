@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.chrome-profile/
+extensions/
+video/
+uploads/
+/results*.json
+.DS_Store

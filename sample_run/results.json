@@ -1,0 +1,223 @@
+{
+  "run_1": [
+    {
+      "company_name": "nutrimmun GmbH",
+      "status": "recorded",
+      "video_path": "video/nutrimmun_GmbH.webm",
+      "video_url": "http://127.0.0.1:8002/media/nutrimmun_GmbH.webm",
+      "address_source": "DB",
+      "address": {
+        "postcode": "48155",
+        "city": "Münster",
+        "street": "Am Mittelhafen",
+        "house_no": "56"
+      },
+      "country": "Deutschland",
+      "city_autofilled": true,
+      "street_suggested": true,
+      "error": null,
+      "platform": "magento",
+      "extension_id": "ekbfakejbikjejafipgbpjemknlgahfc",
+      "extension_rerun": true,
+      "form_empty_at_start": true,
+      "city_method": "autofill",
+      "street_method": "click",
+      "street_letters": 4,
+      "house_no_field": "separate",
+      "entered": {
+        "postcode": "48155",
+        "city": "Münster",
+        "street": "Am Mittelhafen ",
+        "house_no": "56"
+      },
+      "unrelated_filled": [],
+      "seconds": 266.1
+    },
+    {
+      "company_name": "Barolo & Champagne GbR",
+      "status": "platform_mismatch",
+      "video_path": null,
+      "video_url": null,
+      "address_source": "DB",
+      "address": {
+        "postcode": "73061",
+        "city": "Ebersbach",
+        "street": "Diegelsbergerstr.",
+        "house_no": "24"
+      },
+      "country": null,
+      "city_autofilled": null,
+      "street_suggested": null,
+      "error": "shopware: the extension only supports Magento forms",
+      "platform": "shopware",
+      "seconds": 23.9
+    },
+    {
+      "company_name": "Rupp Landhandel GmbH",
+      "status": "recorded",
+      "video_path": "video/Rupp_Landhandel_GmbH.webm",
+      "video_url": "http://127.0.0.1:8002/media/Rupp_Landhandel_GmbH.webm",
+      "address_source": "DB",
+      "address": {
+        "postcode": "55234",
+        "city": "Framersheim",
+        "street": "Bahnhofstraße",
+        "house_no": "101"
+      },
+      "country": "Deutschland",
+      "city_autofilled": false,
+      "street_suggested": true,
+      "error": null,
+      "platform": "magento",
+      "extension_id": "ekbfakejbikjejafipgbpjemknlgahfc",
+      "extension_rerun": true,
+      "form_empty_at_start": true,
+      "city_method": "click",
+      "street_method": "click",
+      "street_letters": 1,
+      "house_no_field": "street",
+      "entered": {
+        "postcode": "55234",
+        "city": "Framersheim",
+        "street": "Bahnhofstr. 101",
+        "house_no": "101"
+      },
+      "unrelated_filled": [],
+      "seconds": 129.9
+    },
+    {
+      "company_name": "schmuckshopping.de",
+      "status": "recorded",
+      "video_path": "video/schmuckshopping.de.webm",
+      "video_url": "http://127.0.0.1:8002/media/schmuckshopping.de.webm",
+      "address_source": "DB",
+      "address": {
+        "postcode": "08344",
+        "city": "Grünhain-Beierfeld",
+        "street": "August-Bebel-Straße",
+        "house_no": "99"
+      },
+      "country": "Deutschland",
+      "city_autofilled": true,
+      "street_suggested": true,
+      "error": null,
+      "platform": "magento",
+      "extension_id": "ekbfakejbikjejafipgbpjemknlgahfc",
+      "extension_rerun": true,
+      "form_empty_at_start": true,
+      "city_method": "autofill",
+      "street_method": "click",
+      "street_letters": 2,
+      "house_no_field": "street",
+      "entered": {
+        "postcode": "08344",
+        "city": "Grünhain-Beierfeld",
+        "street": "August-Bebel-Str. 99",
+        "house_no": "99"
+      },
+      "unrelated_filled": [],
+      "seconds": 117.7
+    },
+    {
+      "company_name": "raumluft-shop.de",
+      "status": "recorded",
+      "video_path": "video/raumluft-shop.de.webm",
+      "video_url": "http://127.0.0.1:8002/media/raumluft-shop.de.webm",
+      "address_source": "DB",
+      "address": {
+        "postcode": "72108",
+        "city": "Rottenburg",
+        "street": "Etzwiesenstraße",
+        "house_no": "33/1"
+      },
+      "country": "Deutschland",
+      "city_autofilled": true,
+      "street_suggested": true,
+      "error": null,
+      "platform": "magento",
+      "extension_id": "ekbfakejbikjejafipgbpjemknlgahfc",
+      "extension_rerun": true,
+      "form_empty_at_start": true,
+      "city_method": "autofill",
+      "street_method": "click",
+      "street_letters": 2,
+      "house_no_field": "street",
+      "entered": {
+        "postcode": "72108",
+        "city": "Rottenburg",
+        "street": "Etzwiesenstr. 33/1",
+        "house_no": "33/1"
+      },
+      "unrelated_filled": [],
+      "seconds": 223.2
+    },
+    {
+      "company_name": "Lampenwelt GmbH",
+      "status": "no_checkout_form",
+      "video_path": null,
+      "video_url": null,
+      "address_source": "DB",
+      "address": {
+        "postcode": "36037",
+        "city": "Fulda",
+        "street": "Rabanusstraße",
+        "house_no": "14-16"
+      },
+      "country": null,
+      "city_autofilled": null,
+      "street_suggested": null,
+      "error": "no address form on https://www.lampenwelt.de/checkout/",
+      "platform": "magento",
+      "extension_id": "ekbfakejbikjejafipgbpjemknlgahfc",
+      "seconds": 185.3
+    },
+    {
+      "company_name": "Semilac",
+      "status": "address_incomplete",
+      "video_path": null,
+      "video_url": null,
+      "address_source": null,
+      "address": null,
+      "country": null,
+      "city_autofilled": null,
+      "street_suggested": null,
+      "error": "postcode, city, street, house_no missing (Impressum: ERROR)",
+      "seconds": 5.8
+    }
+  ],
+  "run_2_only_lampenwelt": [
+    {
+      "company_name": "Lampenwelt GmbH",
+      "status": "recorded",
+      "video_path": "video/Lampenwelt_GmbH.webm",
+      "video_url": "http://127.0.0.1:8002/media/Lampenwelt_GmbH.webm",
+      "address_source": "DB",
+      "address": {
+        "postcode": "36037",
+        "city": "Fulda",
+        "street": "Rabanusstraße",
+        "house_no": "14-16"
+      },
+      "country": "Deutschland",
+      "city_autofilled": true,
+      "street_suggested": true,
+      "error": null,
+      "platform": "magento",
+      "extension_id": "ekbfakejbikjejafipgbpjemknlgahfc",
+      "extension_rerun": true,
+      "form_empty_at_start": true,
+      "city_method": "autofill",
+      "street_method": "click",
+      "street_letters": 1,
+      "house_no_field": "street",
+      "entered": {
+        "postcode": "36037",
+        "city": "Fulda",
+        "street": "Rabanusstr. 14-16",
+        "house_no": "14-16"
+      },
+      "unrelated_filled": [],
+      "seconds": 107.3
+    }
+  ]
+}
